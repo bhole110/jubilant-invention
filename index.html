@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1434068471743259');
+fbq('track', 'PageView');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Telegram Access</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#0f172a;
+--glass:rgba(30,41,59,0.6);
+--blue:linear-gradient(135deg,#00c6ff,#0072ff);
+--accent:#00c6ff;
+--gray:#94a3b8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#0f172a;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+background-image:
+linear-gradient(rgba(15,23,42,0.95),rgba(15,23,42,0.95)),
+repeating-linear-gradient(transparent,transparent 70px,rgba(0,198,255,0.04) 70px,rgba(0,198,255,0.04) 71px),
+repeating-linear-gradient(90deg,transparent,transparent 70px,rgba(0,198,255,0.04) 70px,rgba(0,198,255,0.04) 71px);
+color:white;
+}
+
+.card{
+width:95%;
+max-width:420px;
+background:var(--glass);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:20px;
+padding:25px;
+text-align:center;
+box-shadow:0 10px 40px rgba(0,0,0,0.5);
+animation:fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(15px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.top-badge{
+background:rgba(255,0,80,0.15);
+color:#ff4d6d;
+font-size:11px;
+padding:5px 14px;
+border-radius:20px;
+display:inline-block;
+margin-bottom:15px;
+font-weight:600;
+}
+
+.profile{
+width:95px;
+height:95px;
+margin:0 auto 15px;
+position:relative;
+}
+
+.profile::before{
+content:'';
+position:absolute;
+inset:-5px;
+border-radius:50%;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+filter:blur(12px);
+opacity:0.6;
+}
+
+.profile img{
+width:100%;
+height:100%;
+border-radius:50%;
+object-fit:cover;
+border:3px solid #1e293b;
+position:relative;
+}
+
+h1{
+font-size:24px;
+font-weight:800;
+margin-bottom:8px;
+background:linear-gradient(to right,#fff,#00c6ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.desc{
+font-size:13px;
+color:var(--gray);
+margin-bottom:20px;
+line-height:1.5;
+}
+
+.stats{
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
+font-size:12px;
+}
+
+.stats div span{
+display:block;
+font-size:16px;
+font-weight:800;
+}
+
+.live{
+font-size:11px;
+color:#00ff88;
+margin-bottom:20px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:16px;
+border-radius:14px;
+background:var(--blue);
+color:white;
+font-weight:800;
+font-size:16px;
+text-decoration:none;
+letter-spacing:1px;
+position:relative;
+overflow:hidden;
+transition:0.2s;
+box-shadow:0 5px 25px rgba(0,114,255,0.4);
+}
+
+.btn::after{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(90deg,transparent,rgba(255,255,255,0.5),transparent);
+animation:shine 3s infinite;
+}
+
+@keyframes shine{
+0%{left:-100%}
+20%{left:100%}
+100%{left:100%}
+}
+
+.btn:active{transform:scale(0.96)}
+
+.timer{
+margin-top:20px;
+font-size:12px;
+color:var(--gray);
+}
+
+#countdown{
+display:block;
+font-family:'Orbitron',sans-serif;
+font-size:26px;
+color:var(--accent);
+margin-top:5px;
+}
+
+.footer{
+margin-top:15px;
+font-size:10px;
+color:#475569;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="top-badge">Limited VIP Slots Available</div>
+
+<div class="profile">
+<img src="https://i.ibb.co/TFZXwx6/photo-2026-02-10-22-01-03.jpg" alt="logo">
+</div>
+
+<h1>RAM NUMBERSHOT</h1>
+
+<p class="desc">
+Premium trading insights, daily updates & exclusive VIP access on Telegram.
+</p>
+
+<div class="stats">
+<div><span id="members">0</span>Members</div>
+<div><span>92%</span>Accuracy</div>
+<div><span>Active</span>Status</div>
+</div>
+
+<div class="live">🟢 <span id="liveCount">187</span> people viewing now</div>
+
+<a href="https://t.me/+cRqp3BLN_qwwY2Nl" class="btn telegram-btn">
+JOIN VIP TELEGRAM
+</a>
+
+<div class="timer">
+Access Window Closes In
+<span id="countdown">0:30</span>
+</div>
+
+<div class="footer">
+Educational purpose only. Trading involves risk.
+</div>
+
+</div>
+
+<script>
+
+// Realistic count up
+let memberTarget=8742;
+let current=8500;
+let memberEl=document.getElementById("members");
+
+let counter=setInterval(()=>{
+current++;
+memberEl.textContent=current.toLocaleString();
+if(current>=memberTarget) clearInterval(counter);
+},20);
+
+// Live viewers random fluctuation
+setInterval(()=>{
+let live=Math.floor(Math.random()*20)+170;
+document.getElementById("liveCount").textContent=live;
+},3000);
+
+// Timer
+let time=30;
+let timerEl=document.getElementById("countdown");
+let countdown=setInterval(()=>{
+let m=Math.floor(time/60);
+let s=time%60;
+s=s<10?'0'+s:s;
+timerEl.textContent=${m}:${s};
+time--;
+if(time<0){
+clearInterval(countdown);
+timerEl.textContent="Expired";
+}
+},1000);
+
+// Tracking + vibration
+document.querySelector('.telegram-btn').addEventListener('click',function(){
+if(navigator.vibrate) navigator.vibrate(40);
+fbq('track','Subscribe');
+});
+
+</script>
+
+</body>
+</html>
